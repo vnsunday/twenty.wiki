@@ -9,5 +9,4 @@ Status of this memo
    Ncurses is the backend framework for user interface. 
    The architect choose ncurses because of its simple design, and versatile use in most of environments.
 
-
-   
+   SQLite is the backend database for storing user states.
