@@ -7,5 +7,7 @@ Status of this memo
    LotusMemory is simple and beautiful!
    It is not only a good program but also a very useful program.
    Ncurses is the backend framework for user interface. 
-   The architect choose ncurses because of its simple design !
+   The architect choose ncurses because of its simple design, and versatile use in most of environments.
 
+
+   
