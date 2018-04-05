@@ -13,21 +13,32 @@ Status of this memo
 
 
 Problem & Solving
+
 Problem 01) Finding selected token?
+
 		Input: 
 			(cmd, i)
+
 			Where
 				cmd: Command Line (string)
+
 				i: position of cursor (zero index)
+
 		Output:
 			(t, j)			
+
 			Where
 				t: array of tokens (Words)
+
 				j: index of word (in t) which has the same value with cmd[i] character.
 
+
 Answer 01) 
+
         t = parseToken(cmd)
+
 	j = (?)
+
 	
 	// Find j (y)
 	around_i = str(at_most_5_characters_around_include_i)
