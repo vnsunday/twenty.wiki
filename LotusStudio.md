@@ -10,3 +10,40 @@ Status of this memo
    The architect choose ncurses because of its simple design, and versatile use in most of environments.
 
    SQLite is the backend database for storing user states.
+
+
+Problem & Solving
+Problem 01) Finding selected token?
+		Input: 
+			(cmd, i)
+			Where
+				cmd: Command Line (string)
+				i: position of cursor (zero index)
+		Output:
+			(t, j)			
+			Where
+				t: array of tokens (Words)
+				j: index of word (in t) which has the same value with cmd[i] character.
+
+Answer 01) 
+        t = parseToken(cmd)
+	j = (?)
+	
+	// Find j (y)
+	around_i = str(at_most_5_characters_around_include_i)
+	c = find(t, around_i)	// Candidates
+
+	if c.size() == 1
+		j = c[0]
+	else
+	{
+		for (c1 in c)
+		{
+			s = cmd.index_of(c1)
+
+			if (s>= i && i < s + c1.size())
+			{
+				j = c1
+			}
+		}
+	}
