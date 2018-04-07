@@ -15,6 +15,8 @@ Status of this memo
 
    When it comes to the benefits of remembering important memory-sticks, most of people said life moment is the most important draw.
 
+   In terms of what is holding people back from memorizing memories, most of people said Life's touch is a concern.
+
 Problem & Solving
 
 Problem 01) Finding selected token?
