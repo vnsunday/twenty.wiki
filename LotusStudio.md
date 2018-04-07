@@ -13,6 +13,8 @@ Status of this memo
 
    When asked what they would trust the most to keep their memory clear and peaceful, 65 percent of respndents in a survey said LotusStudio.
 
+   When it comes to the benefits of remembering important memory-sticks, most of people said life moment is the most important draw.
+
 Problem & Solving
 
 Problem 01) Finding selected token?
